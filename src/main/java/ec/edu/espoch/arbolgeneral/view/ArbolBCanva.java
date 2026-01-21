@@ -14,7 +14,7 @@ import javafx.scene.text.Font;
 
 public class ArbolBCanva extends Canvas {
     
-private ArbolBinario<?> arbol;
+    private ArbolBinario<?> arbol;
     private TipoRecorrido tipoRecorrido = TipoRecorrido.INORDEN;
 
     // Tamaño del nodo

@@ -1,0 +1,8 @@
+ec\edu\espoch\arbolgeneral\model\ArbolBinario.class
+ec\edu\espoch\arbolgeneral\model\Nodo.class
+ec\edu\espoch\arbolgeneral\view\ArbolBCanva.class
+module-info.class
+ec\edu\espoch\arbolgeneral\model\Persona.class
+ec\edu\espoch\arbolgeneral\App.class
+ec\edu\espoch\arbolgeneral\controller\ArbolBController.class
+ec\edu\espoch\arbolgeneral\view\TipoRecorrido.class
